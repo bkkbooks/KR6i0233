@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0233/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛為海龍王說法印經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T15/T15n0599.xml
+    old_id: T15n0599
+hash: sha256:f31e7e7bb2d43023b3ebda172f86c311d43e5c668ead50aa89e8f94ea1efa614

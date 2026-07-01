@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6i0233/T/v1
+canonical_location: https://kanripo.org/bkk/KR6i0233/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛為海龍王說法印經
+  identifiers:
+    krp: KR6i0233
+    cbeta: T15n0599
+    cbeta_old_id: T15n0599
+    authorityid: CA0001082
+    json_key: T0599
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T15/T15n0599.xml
+    old_id: T15n0599
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0233_000-T.yaml, hash: 'sha256:f31e7e7bb2d43023b3ebda172f86c311d43e5c668ead50aa89e8f94ea1efa614'}
+  - {seq: 1, filename: KR6i0233_001-T.yaml, hash: 'sha256:9655e3e3510d44ca9c9044f6ceb378cde1564181828b04771e0e18e1e691c2e2'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6i0233_000-T.markers.yaml, hash: 'sha256:673de722f570f99ce1b360b84f52771882cf53a779f1913c178e2c70e758c91c'}
+  - {seq: 1, role: markers, filename: assets/KR6i0233_001-T.markers.yaml, hash: 'sha256:9b5c55c2346693a5f3b5100582dbb4a8f68b7a1fa9f2c5d063531763b367f537'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0233_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 221
+  label: 佛為海龍王說法印經
+  type: juan
+  level: 1
+hash: sha256:44f1b5fbc02936d87e66dfb95fd20d47968ef45c886419e962eb1c253a6d4b8a
