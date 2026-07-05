@@ -15,16 +15,25 @@ metadata:
   edition:
     short: bkk
 editions:
-- {short: 宋, label: 宋, source_xml_id: wit1}
-- {short: 元, label: 元, source_xml_id: wit2}
-- {short: 明, label: 明, source_xml_id: wit3}
-- {short: 宮, label: 宮, source_xml_id: wit4}
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit2
+- short: 明
+  label: 明
+  source_xml_id: wit3
+- short: 宮
+  label: 宮
+  source_xml_id: wit4
 assets:
   parts:
   - {seq: 0, filename: KR6i0233_000.yaml, hash: 'sha256:f31e7e7bb2d43023b3ebda172f86c311d43e5c668ead50aa89e8f94ea1efa614'}
-  - {seq: 1, filename: KR6i0233_001.yaml, hash: 'sha256:cb6f03e77f551f7c5fe5a4a389e6deb03ae99bd6d58cd7cd3068c286b24c5347'}
+  - {seq: 1, filename: KR6i0233_001.yaml, hash: 'sha256:9655e3e3510d44ca9c9044f6ceb378cde1564181828b04771e0e18e1e691c2e2'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6i0233_001.markers.yaml, hash: 'sha256:276c5ae012a55637b410b292e1e0940fa5a4abafb6bf65ab6172347d65063c7a'}
+  - {seq: 0, role: markers, filename: assets/KR6i0233_000.markers.yaml, hash: 'sha256:208a5de107b4c0df7c137246a1301f607b1b9cfc6d93ff355c30bdeb71e46917'}
+  - {seq: 1, role: markers, filename: assets/KR6i0233_001.markers.yaml, hash: 'sha256:0372a75f27100778f86012a3eca6c8d6957a2f878ed6d756309794af88482ad9'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +45,4 @@ table_of_contents:
   label: 佛為海龍王說法印經
   type: juan
   level: 1
-hash: sha256:41b23492e2dcf3d85aaef5aad7c3d2de0172e6614464198080f4cd91fd0127fb
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:d6f0233c2aa046c4ac37ff51b727558fe54e1842beb0fe3d38d63fb450bf01ef
