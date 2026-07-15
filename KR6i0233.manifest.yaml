@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6i0233/v1
 canonical_location: https://kanripo.org/bkk/KR6i0233/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛為海龍王說法印經
   identifiers:
@@ -30,10 +30,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6i0233_000.yaml, hash: 'sha256:f31e7e7bb2d43023b3ebda172f86c311d43e5c668ead50aa89e8f94ea1efa614'}
-  - {seq: 1, filename: KR6i0233_001.yaml, hash: 'sha256:9655e3e3510d44ca9c9044f6ceb378cde1564181828b04771e0e18e1e691c2e2'}
+  - {seq: 1, filename: KR6i0233_001.yaml, hash: 'sha256:efc5a12fed45b498ac47e34d4681d3cbe181acf624233bc6f5ec6aad5631bac5'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6i0233_000.markers.yaml, hash: 'sha256:208a5de107b4c0df7c137246a1301f607b1b9cfc6d93ff355c30bdeb71e46917'}
-  - {seq: 1, role: markers, filename: assets/KR6i0233_001.markers.yaml, hash: 'sha256:0372a75f27100778f86012a3eca6c8d6957a2f878ed6d756309794af88482ad9'}
+  - {seq: 1, role: markers, filename: assets/KR6i0233_001.markers.yaml, hash: 'sha256:03d3b5d38b03493fe7e447260d32d0b0c045d9d1c8a5dd420770bc373febfbdf'}
 table_of_contents:
 - ref:
     seq: 1
@@ -45,4 +45,7 @@ table_of_contents:
   label: 佛為海龍王說法印經
   type: juan
   level: 1
-hash: sha256:d6f0233c2aa046c4ac37ff51b727558fe54e1842beb0fe3d38d63fb450bf01ef
+hash: sha256:536761f59888e9ce9fad477d398e99b9c063a523d90d0f3b417518a926232c25
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
